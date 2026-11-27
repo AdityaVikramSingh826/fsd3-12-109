@@ -16,11 +16,11 @@
 3. open vite.config.js then add dependency as below 
     import { defineConfig } from 'vite';
     import tailwindcss from '@tailwindcss/vite'
-    
+    ```
     export default defineConfig({
   plugins: [react(),
     tailwindcss()],
     })
-
+   ```
 4. open src/index.css and remove all contents then paste @import "tailwinds" ; as first line.
 ```
