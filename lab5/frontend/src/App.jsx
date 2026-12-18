@@ -1,5 +1,7 @@
 // import MyButton from "./MyButton";
 
+import ProductList from "./Components/ProductList";
+
 // const User = () => {
 //   const data = {
 //     name: "Ramesh Mishra",
@@ -60,20 +62,26 @@
 
 // export default App;
 
-import { useState } from "react";
-import MyButton from "./MyButton";
-import Home from "./pages/Home";
-import Login from "./pages/Login";
+// import { useState } from "react";
+// import MyButton from "./MyButton";
+// import Home from "./pages/Home";
+// import Login from "./pages/Login";
+
+// function App() {
+//   const [isLoggedIn, setIsLoggedIn] = useState(false);
+//   // if else by ternary operator
+//   return (isLoggedIn ? <Home setIsLoggedIn={setIsLoggedIn} /> : <Login setIsLoggedIn={setIsLoggedIn} />);
+
+//   // agar ye hai toh woh hoga
+//   // return isLoggedIn && <Home />;
+
+//   // return isLoggedIn || <Login />;
+// }
+
+// export default App;
 
 function App() {
-  const [isLoggedIn, setIsLoggedIn] = useState(false);
-  // if else by ternary operator
-  return (isLoggedIn ? <Home setIsLoggedIn={setIsLoggedIn} /> : <Login setIsLoggedIn={setIsLoggedIn} />);
-
-  // agar ye hai toh woh hoga
-  // return isLoggedIn && <Home />;
-
-  // return isLoggedIn || <Login />;
+  return <ProductList />;
 }
 
 export default App;
