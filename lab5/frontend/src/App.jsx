@@ -1,6 +1,6 @@
 // import MyButton from "./MyButton";
 
-import Login19 from "./Components/Login19";
+import Registration from "./Components/Registration";
 
 // const User = () => {
 //   const data = {
@@ -81,7 +81,7 @@ import Login19 from "./Components/Login19";
 // export default App;
 
 function App() {
-  return <Login19 />;
+  return <Registration />;
 }
 
 export default App;
